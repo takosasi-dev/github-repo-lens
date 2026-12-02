@@ -1,6 +1,6 @@
-<img src="icons/128.png" width="96" alt="RepoLens のアイコン">
-
 # RepoLens
+
+![RepoLens の見出しの絵: 書類の箱と枝分かれの玉を、柄つきのレンズで覗く](docs/hero.png)
 
 GitHub のリポジトリを調べるための Chrome 拡張です。
 
